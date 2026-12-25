@@ -6,7 +6,7 @@
 
 ---
 
-## The UX Design Roadmap
+## ‏The UX Design Roadmap
 
 **صاحبه:** [Simonas Maciulis](https://www.linkedin.com/in/simonasmaciulis/)
 
@@ -16,13 +16,13 @@
 - ابدأ بفهم يعني إيه Design ودور الـ UX Designer، قبل أي أداة.
 - افصل بين **Problem Space** (المشكلة، المستخدم، البيانات) و **Solution Space** (الأولويات، الـ IA، الـ Flows، الـ Prototypes).
 - البحث مش مرحلة وبتخلص، ده عادة.
-- Figma أداة مش هدف.
+- ‏Figma أداة مش هدف.
 - اتعلم من شغل غيرك، وخلّي المطورين في صفك.
 - الـ Portfolio والـ CV في الآخر، بعد ما يبقى عندك شغل تحكي عنه.
 
 ---
 
-## Onboarding UX/UI Design Patterns
+## ‏Onboarding UX/UI Design Patterns
 
 **صاحبته:** Elizabeth Alli من [DesignerUp](https://designerup.co/blog/the-14-types-of-onboarding-ux-ui-used-by-top-apps-and-how-to-copy-them/)
 
@@ -50,7 +50,7 @@
 
 ---
 
-## The UI Infinity Stones
+## ‏The UI Infinity Stones
 
 **صاحبته:** Samaneh
 
@@ -60,7 +60,7 @@
 
 ---
 
-## Resources to Learn UI/UX Without a Degree
+## ‏Resources to Learn UI/UX Without a Degree
 
 **صاحبه:** [Arpit Chandak](https://arpitchandak.gumroad.com)
 
